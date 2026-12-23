@@ -10,6 +10,8 @@ Descarga el fangame desde [página del proyecto](https://pokemonawakening.blogsp
 
 **Versión requerida** · v1.1 SPA para Windows
 
+**Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
+
 **Rendimiento en R36S** · Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.
 
 ## Instalación
