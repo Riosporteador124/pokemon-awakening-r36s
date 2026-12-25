@@ -14,6 +14,21 @@ Descarga el fangame desde [página del proyecto](https://pokemonawakening.blogsp
 
 **Rendimiento en R36S** · Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Pokémon Awakening.sh](src/Pok%C3%A9mon%20Awakening.sh)
+
+Los scripts de Python preparan los recursos. Las extensiones de Ruby en game/ports gestionan los controles, el audio, los textos y el contador de FPS.
+
+- [fps_hud.rb](src/awakening/game/ports/fps_hud.rb)
+- [frame_opt.rb](src/awakening/game/ports/frame_opt.rb)
+- [pad_names.rb](src/awakening/game/ports/pad_names.rb)
+- [port_clocks.py](src/awakening/port_clocks.py)
+- [prepare_rgss.py](src/awakening/prepare_rgss.py)
+- [portcompat.sh](src/awakening/setup/portcompat.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae pokemon-awakening-r36s.zip en ports/ de la microSD. Deja Pokémon Awakening.sh junto a la carpeta awakening/.
