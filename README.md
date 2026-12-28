@@ -1,5 +1,5 @@
 <h1 align="center">Pokémon Awakening</h1>
-<p align="center"><strong>Port por Dani · R36S</strong><br>PC · En pruebas · FPS pendientes</p>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC · En pruebas</p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23"><img src="pokemon-awakening.webp" width="760" alt="Pokémon Awakening · Dani"></a>
 </p>
