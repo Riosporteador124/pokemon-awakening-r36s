@@ -1,10 +1,19 @@
-# Pokémon Awakening · R36S
+<h1 align="center">Pokémon Awakening</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC · En pruebas · FPS pendientes</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23"><img src="pokemon-awakening.webp" width="760" alt="Pokémon Awakening · Dani"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/download/r36s-2026-12-23/pokemon-awakening-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#si-no-arranca">Ayuda</a> · <a href="https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23">Ver release</a></p>
 
-![Pokémon Awakening · Dani](pokemon-awakening.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar pokemon-awakening-r36s.zip](https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/download/r36s-2026-12-23/pokemon-awakening-r36s.zip)** · [Releases](https://github.com/Riosporteador124/pokemon-awakening-r36s/releases) · [SHA-256](SHA256SUMS.txt)
+[SHA-256](SHA256SUMS.txt)
 
-> **Antes de empezar** · Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. El ZIP del adaptador no incluye el juego.
+> **Antes de empezar** · Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. El ZIP del port no incluye el juego.
 
 Descarga el fangame desde [página del proyecto](https://pokemonawakening.blogspot.com/p/descarga-del-juego.html).
 
@@ -14,7 +23,7 @@ Descarga el fangame desde [página del proyecto](https://pokemonawakening.blogsp
 
 **Rendimiento en R36S** · Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.
 
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Pokémon Awakening.sh](src/Pok%C3%A9mon%20Awakening.sh)
 
@@ -32,7 +41,7 @@ La carpeta `src/` reúne los archivos de código disponibles en el paquete de di
 ## Instalación
 
 1. Extrae pokemon-awakening-r36s.zip en ports/ de la microSD. Deja Pokémon Awakening.sh junto a la carpeta awakening/.
-2. Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/awakening/gamedata/. No coloques ahí el ZIP del adaptador.
+2. Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/awakening/gamedata/. No coloques ahí el ZIP del port.
 3. Abre Ports → Pokémon Awakening. Espera a que termine la preparación de gráficos, sonido y archivos. Select + Start cancela la preparación. Abre el port de nuevo para continuar.
 4. Los siguientes arranques reutilizan los recursos preparados. Respalda awakening/userdata/ antes de actualizar.
 
@@ -51,3 +60,7 @@ El juego de RPG Maker XP usa mkxp-z y RGSS en ARM32. El preparador ARM64 localiz
 Verifica la versión del fangame y el soporte ARM32 del firmware. Si copias archivos sueltos, incluye `Game.ini` y las carpetas `Data`, `Graphics`, `Audio` y `Fonts`. El preparador también reconoce `Game.rgssad`. Esta revisión está en pruebas.
 
 **Respaldo** · Aunque el LEEME interno dice que se conservan los originales, el preparador de consola incluye una limpieza después de la verificación. Usa siempre una copia en la microSD. Al instalar ambos fangames, sus guías y herramientas de Windows tienen nombres comunes en la raíz del ZIP. Guarda cada paquete por separado en tu PC.
+
+## Créditos y licencias
+
+Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
